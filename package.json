@@ -1,0 +1,17 @@
+{
+  "name": "skool-success",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Proof-of-concept: authenticate against Skool's internal API using a creator's own session cookies.",
+  "main": "skool-poc.js",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node skool-poc.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
